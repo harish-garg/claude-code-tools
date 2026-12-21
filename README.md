@@ -21,6 +21,7 @@ Track your Claude Code usage, analyze patterns, and optimize your workflow.
 - **[Ccusage App](https://github.com/EthanBarlo/ccusage-app)** - Native application with graphs and visualizations
 
 - **[CCOwl](https://github.com/sivchari/ccowl)** - Cross-platform status bar app for real-time monitoring
+- **[ReMynd](https://remyndai.com)** - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ### Editor & Tool Integrations
 - **[ccusage Raycast Extension](https://www.raycast.com/nyatinte/ccusage)** - Quick usage checks within Raycast
